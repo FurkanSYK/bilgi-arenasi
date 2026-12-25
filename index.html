@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bilgi Arenası</title>
+<style>
+  body{margin:0;font-family:sans-serif;background:#1e1b4b;color:#fff;text-align:center;padding:24px}
+  #kutu{max-width:480px;margin:auto}
+  button{display:block;width:100%;margin:10px 0;padding:16px;font-size:18px;border:0;border-radius:12px;background:#fff;color:#1e1b4b}
+  button.dogru{background:#22c55e;color:#fff}
+  button.yanlis{background:#ef4444;color:#fff}
+</style>
+</head>
+<body>
+<div id="kutu"></div>
+<script>
+// Her satır: soru, DOĞRU cevap, sonra 3 yanlış cevap
+const sorular = [
+  ["Türkiye'nin başkenti neresidir?","Ankara","İstanbul","İzmir","Bursa"],
+  ["En büyük okyanus hangisidir?","Büyük Okyanus","Atlas","Hint","Arktik"],
+  ["Suyun kimyasal formülü
